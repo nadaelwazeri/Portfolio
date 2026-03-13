@@ -1,0 +1,218 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+html {
+	scroll-behavior: smooth;
+}
+.body {
+	font-family: "Montserrat", sans-serif;
+}
+.btn-contact {
+	background-color: #a53dff;
+	border-radius: 5px;
+	padding: 10px;
+}
+nav .btn-contact:hover {
+	background-color: #a43dffa3;
+}
+nav .nav-link {
+	color: black;
+	transition: 0.5s;
+}
+.navbar .nav-item {
+	width: fit-content;
+	margin: auto;
+}
+nav .nav-item .hvr-underline-from-left:before {
+	background-color: #a43dffa3;
+}
+header {
+	background-image: linear-gradient(
+		to right,
+		rgba(255, 255, 255, 0.547),
+		#db4df171
+	);
+}
+.info h1 {
+	font-family: "Montserrat", sans-serif;
+	font-weight: 600;
+}
+.info .btn-proj {
+	background-color: #a53dff;
+	color: white;
+	border-radius: 5px;
+	padding: 15px;
+	border: none;
+	transition: 0.5s;
+}
+.info .btn-proj:hover {
+	background-color: #a43dffb6;
+}
+.info .btn-down {
+	border: 1px solid #a43dffa3;
+	background-color: white;
+	color: #a53dff;
+	border-radius: 5px;
+	padding: 15px;
+	transition: 0.4s;
+}
+.info .btn-down:hover {
+	background-color: #a53dff;
+	color: white;
+}
+.work {
+	background-color: #f0f1f39a;
+}
+.work h1 {
+	font-family: "Montserrat", sans-serif;
+	font-weight: 600;
+}
+.work .squ {
+	padding: 25px;
+	background-color: #fafbfb;
+	box-shadow: 0px 6px 6px rgba(0, 0, 0, 0.209);
+	transition: 0.4s;
+	border-radius: 5px;
+	margin: 15px;
+}
+.work .squ:hover {
+	background-color: white;
+	transform: translateY(-10px);
+}
+.work .squ:hover .icon {
+	color: white;
+	background-color: #a53dff;
+}
+.work .icon {
+	width: 50px;
+	height: 50px;
+	background-color: #f5eafe;
+	color: #a53dff;
+	border-radius: 5px;
+	transition: 0.4s;
+	margin-bottom: 20px;
+	line-height: 50px;
+	text-align: center;
+	font-size: 20px;
+}
+.work .ser h2 {
+	font-family: "Montserrat", sans-serif;
+	font-weight: 600;
+}
+.work .ser .squ h3 {
+	font-family: "Montserrat", sans-serif;
+	font-weight: 600;
+	color: #a53dff;
+	padding-bottom: 10px;
+}
+.work .ser .squ .hvr-underline-from-center:before {
+	background-color: #a53dff;
+}
+.work .ser .nav-link:focus {
+	background-color: #a43dff96;
+}
+
+.port h2 {
+	font-family: "Montserrat", sans-serif;
+	font-weight: 600;
+	font-size: 35px;
+}
+.port .card h4 {
+	font-family: "Montserrat", sans-serif;
+	font-weight: 600;
+	color: black;
+}
+.port .btn-view {
+	border: 1px solid #a43dffa3;
+	background-color: white;
+	color: #a53dff;
+	border-radius: 5px;
+	padding: 10px;
+	transition: 0.4s;
+}
+.port .btn-view:hover {
+	background-color: #a53dff;
+	color: white;
+}
+.idea {
+	background-color: #132238;
+}
+.idea h1 {
+	font-family: "Montserrat", sans-serif;
+	color: white;
+	text-transform: capitalize;
+}
+.idea .btn-let {
+	border: none;
+	background-color: #a53dff;
+	color: white;
+	border-radius: 5px;
+	padding: 10px;
+	transition: 0.4s;
+	font-size: large;
+}
+.idea .btn-let:hover {
+	background-color: white;
+	color: #a53dff;
+}
+.dis {
+	background-image: linear-gradient(
+		to right,
+		rgba(255, 255, 255, 0.547),
+		#db4df171
+	);
+}
+.dis h1 {
+	font-family: "Montserrat", sans-serif;
+}
+.dis .cont {
+	padding: 20px;
+	background-color: #fafbfb;
+	box-shadow: 0px 6px 6px rgba(0, 0, 0, 0.209);
+	transition: 0.4s;
+	border-radius: 5px;
+	margin: 15px;
+}
+.dis .cont:hover {
+	background-color: white;
+	transform: translateY(-10px);
+}
+.dis .icon {
+	width: 50px;
+	height: 50px;
+	background-color: #f5eafe;
+	color: #a53dff;
+	border-radius: 5px;
+	transition: 0.4s;
+	line-height: 50px;
+	text-align: center;
+	font-size: 20px;
+}
+.dis .icon:hover {
+	color: white;
+	background-color: #a53dff;
+}
+.dis .cont:hover .icon {
+	color: white;
+	background-color: #a53dff;
+}
+.dis .form input,
+.dis .form textarea {
+	outline: none;
+	border-bottom: 1px solid #a53dff;
+	margin: 10px 0px;
+	padding: 15px;
+}
+.dis .form .btn-sub {
+	border: 1px solid #a43dffa3;
+	background-color: white;
+	color: #a53dff;
+	border-radius: 5px;
+	padding: 10px;
+	transition: 0.4s;
+}
+.dis .form .btn-sub:hover {
+	background-color: #a53dff;
+	color: white;
+}
+footer {
+	background-color: #132238;
+}
